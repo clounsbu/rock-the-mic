@@ -1,0 +1,183 @@
+/* CSS reset */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General styles
+color pallete
+    - #23282c Blue
+    - #d33826 Orange/Red
+    - #d5c3a1 Gold
+ */
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Public Sans", sans-serif;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.column {
+    flex-direction: column;
+}
+input:focus{
+    background-color: #d5c3a1;
+}
+/* Header Styles */
+header {
+    background-color: #23282c ;
+    padding-bottom: 20px;
+    align-items: center;
+}
+
+.logo-img img {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.navbar {
+    gap: 15px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #d5c3a1 ;
+}
+
+.navbar a:hover {
+    color: #d33826 ;
+}
+
+/* Banner Styles */
+.banner {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("../images/concert2.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-text {
+    padding-top: 75px;
+    gap: 30px;
+}
+
+.book-btn, .viewall-btn {
+    padding: 10px 30px;
+    background-color: #d33826;
+    text-decoration: none;
+    color: #d5c3a1;
+    font-weight: 600;
+    border-radius: 9px;
+    border: 2px solid #d5c3a1;
+    display: inline-block;
+    font-size: 1.2em;
+}
+
+.book-btn:hover {
+    background-color: #c54d3e;
+}
+
+/* Upcoming Events Styles */
+.upcoming-events {
+    padding: 80px;
+}
+
+.upcoming-events h1 {
+    text-align: center;
+    color: #d33826;
+}
+
+.events {
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.concert {
+    width: 300px;
+    box-shadow: 0 5px 35px lightgray;
+    padding: 20px;
+}
+
+.poster {
+    height: 250px;
+    width: 100%;
+}
+
+.concert-info {
+    text-align: center;
+    color: #23282c;
+    align-items: center;
+}
+
+.concert-info h3 {
+    color: #d33826;
+}
+
+.signup-btn {
+    margin-top: 15px;
+    text-decoration: none;
+    color: #d5c3a1;
+    background-color: #d33826;
+    border-radius: 9px;
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.signup-btn:hover {
+    background-color: #c54d3e;
+}
+
+.events-btn {
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* Footer Styles */
+.footer {
+    background-color: #23282c;
+    color: #d5c3a1;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding: 15px;
+}
+
+.social-media {
+    align-items: center;
+}
+
+.fa {
+    text-decoration: none;
+    color: #fff;
+    font-size: 25px;
+    padding: 5px;
+}
+
+/* Media Queries */
+@media screen and (min-width: 600px) {
+    .header {
+        justify-content: center;
+    }
+
+    .navbar {
+        font-size: 1.2em;
+        gap: 40px;
+    }
+
+    .events {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock the Mic</title>
+    <link rel="icon" type="image/x-icon" href="../images/logo-w-bgrd.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="header d-flex column">
+      <div class="logo-img">
+        <a href="../index.html"
+          ><img
+            src="../images/logo.jpeg.png"
+            alt="Rock the mic logo"
+            class="logo"
+        /></a>
+      </div>
+      <!-- Navbar -->
+      <nav id="menu">
+        <ul class="navbar d-flex">
+          <li class="nav-link"><a href="../index.html">Home</a></li>
+          <li class="nav-link"><a href="./about.html">About</a></li>
+          <li class="nav-link"><a href="./events.html">Events</a></li>
+          <li class="nav-link"><a href="./book.html">Book</a></li>
+          <li class="nav-link"><a href="./contact.html">Conatct</a></li>
+        </ul>
+      </nav>
+      <!-- end of navbar -->
+    </header>
+    <!-- End of Header -->
+
+    <!-- Banner Section -->
+    <section class="banner-contact d-flex column">
+      <div class="banner-text">
+        <div class="banner-text d-flex column">
+          <h1>Contact Us</h1>
+        </div>
+      </div>
+    </section>
+    <!-- End of banner -->
+
+    <!-- Form -->
+    <section class="contact d-flex column">
+      <div class="form-container d-flex column">
+        <div class="form-text">
+          <h3>Leave us a message!</h3>
+          <p>Fields marked with an asterisk (*) are required.</p>
+        </div>
+        <form>
+          <div class="input-box">
+            <input
+              type="text"
+              name="firstname"
+              id="firstName"
+              placeholder="First Name*"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="text"
+              name="lastname"
+              id="lastName"
+              placeholder="Last Name*"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Email*"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="number"
+              name="phone"
+              id="phone"
+              placeholder="Phone (Optional)"
+            />
+          </div>
+          <div class="input-box">
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Write a Message"
+            ></textarea>
+          </div>
+          <div class="submit"><input type="submit" value="submit" /></div>
+        </form>
+      </div>
+      <div class="contact-info d-flex column">
+        <h3>Venue Info</h3>
+        <p>651 Main Street, Worcester MA 01605</p>
+        <a href="#">info@rockthemic.net</a>
+        <p>(555) 475-7866</p>
+        <p>Box Office Hours <br />(mon-fri 11am-4:30pm)</p>
+        <br />
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d188932.48885228444!2d-71.95665596224212!3d42.27702613634312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e406585a2a8b0d%3A0x9e137dd87fca4d6d!2sWorcester%2C%20MA!5e0!3m2!1sen!2sus!4v1768005898480!5m2!1sen!2sus"
+          width="300"
+          height="200"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+    <!-- end of form -->
+
+    <!-- Footer -->
+    <footer class="footer d-flex">
+      <p>&copy;2026 Chris Lounsbury</p>
+      <div class="social-media d-flex column">
+        <h4>Connect with us</h4>
+        <div class="social-links">
+          <a href="#" class="fa fa-facebook"></a>
+          <a href="#" class="fa fa-twitter"></a>
+          <a href="#" class="fa fa-youtube"></a>
+        </div>
+      </div>
+    </footer>
+    <!-- end of footer -->
+  </body>
+</html>

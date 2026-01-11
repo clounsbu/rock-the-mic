@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock the Mic</title>
+    <link rel="icon" type="image/x-icon" href="../images/logo-w-bgrd.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/book.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="header d-flex column">
+      <div class="logo-img">
+        <a href="../index.html"
+          ><img
+            src="../images/logo.jpeg.png"
+            alt="Rock the mic logo"
+            class="logo"
+        /></a>
+      </div>
+      <!-- Navbar -->
+      <nav id="menu">
+        <ul class="navbar d-flex">
+          <li class="nav-link"><a href="../index.html">Home</a></li>
+          <li class="nav-link"><a href="./about.html">About</a></li>
+          <li class="nav-link"><a href="./events.html">Events</a></li>
+          <li class="nav-link"><a href="./book.html">Book</a></li>
+          <li class="nav-link"><a href="./contact.html">Conatct</a></li>
+        </ul>
+      </nav>
+      <!-- end of navbar -->
+    </header>
+    <!-- End of Header -->
+
+    <!-- Banner Section -->
+    <section class="banner-book d-flex column">
+      <div class="banner-text d-flex column">
+        <div class="banner-text">
+          <h1>Bookings</h1>
+        </div>
+      </div>
+    </section>
+    <!-- End of Banner -->
+
+    <!--Booking Section -->
+    <section class="book d-flex column">
+      <h2>
+        Interested in booking a show or want to sign up for an open mic night?
+      </h2>
+      <div class="form-container d-flex column">
+        <div class="form-text">
+          <h3>Fill out form below</h3>
+          <p>Fields marked with an asterisk (*) are required.</p>
+        </div>
+        <form>
+          <div class="input-box">
+            <input
+              type="text"
+              name="firstname"
+              id="firstName"
+              placeholder="First Name*"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="text"
+              name="lastname"
+              id="lastName"
+              placeholder="Last Name*"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="text"
+              name="band-name"
+              id="band-name"
+              placeholder="Artist/Band Name*"
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="text"
+              name="music"
+              id="music"
+              placeholder="Link to music website, spotify, soundcloud etc."
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Email*"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="number"
+              name="phone"
+              id="phone"
+              placeholder="Phone (Optional)"
+            />
+          </div>
+          <div class="input-box">
+            <input
+              type="text"
+              name="location"
+              id="location"
+              placeholder="Location City, State, Zip*"
+            />
+          </div>
+          <div class="input-box d-flex column">
+            <label for="date">Ideal date of show or open mic*</label>
+            <input type="date" name="date" id="date" required />
+          </div>
+          <div class="input-box">
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Write a Message"
+            ></textarea>
+          </div>
+          <div class="submit"><input type="submit" value="submit" /></div>
+        </form>
+      </div>
+    </section>
+    <!-- End of booking section -->
+
+    <!-- Footer -->
+    <footer class="footer d-flex">
+      <p>&copy;2026 Chris Lounsbury</p>
+      <div class="social-media d-flex column">
+        <h4>Connect with us</h4>
+        <div class="social-links">
+          <a href="#" class="fa fa-facebook"></a>
+          <a href="#" class="fa fa-twitter"></a>
+          <a href="#" class="fa fa-youtube"></a>
+        </div>
+      </div>
+    </footer>
+    <!-- end of footer -->
+  </body>
+</html>
